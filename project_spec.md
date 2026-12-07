@@ -28,19 +28,14 @@ FootballDex is a mobile soccer encyclopedia that allows fans to discover clubs, 
 
 Required Features:
 
-- [ ] User can browse a scrollable RecyclerView of clubs with name, league/country, and crest when available.
-- [ ] User can search loaded clubs by name.
-- [ ] User can select a supported league and view its clubs.
-- [ ] User can tap a club to view its name, country, league, stadium, founding year, and crest when available.
-- [ ] User can add and remove favorite clubs and revisit them after restarting the app.
-- [ ] App retrieves club data over the Internet and uses consistent custom styling throughout.
-- [ ] App displays loading, empty, and network error states.
+- [x] User can browse a scrollable RecyclerView of clubs with name, league/country, and crest when available.
+- [x] User can search loaded clubs by name.
+- [x] User can select a supported league and view its clubs.
+- [x] User can tap a club to view its name, country, league, stadium, founding year, and crest when available.
+- [x] User can add and remove favorite clubs and revisit them after restarting the app.
+- [x] App retrieves club data over the Internet and uses consistent custom styling throughout.
+- [x] App displays loading, empty, and network error states.
 
-Stretch Features:
-
-- [ ] Player profiles and squad lists.
-- [ ] League standings and recent match results.
-- [ ] Club comparison and expanded league coverage.
 
 ### 2. Chosen API(s)
 
@@ -80,14 +75,6 @@ Required Feature
 Low-fidelity screen sketches (illustrative content, not live data).
 
 <img src="wireframes/overview.png" width="800" alt="Four FootballDex wireframes: club directory, club details, league selection, and favorites">
-
-### [BONUS] Digital Wireframes & Mockups
-
-The individual low-fidelity digital sketches are available here: [Home](wireframes/home.png), [Club Details](wireframes/club_details.png), [Leagues](wireframes/leagues.png), [Favorites](wireframes/favorites.png).
-
-### [BONUS] Interactive Prototype
-
-Not included in Milestone 1.
 
 ## Build Notes
 
